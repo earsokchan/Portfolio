@@ -67,9 +67,9 @@ export const Hero: React.FC = () => {
             <span>EAR SOKCHAN — PORTFOLIO 2026</span>
           </div>
           <div className="flex items-center gap-3 text-[#fff3e6]/80">
-            <span>FULL-STACK DEVELOPER & THEME ARCHITECT</span>
+            <span>FULL-STACK DEVELOPER · FOUNDER OF BUILWARE.APP</span>
             <span>·</span>
-            <span>PHNOM PENH, CAMBODIA</span>
+            <span>VOAT PHNUM, PHNOM PENH, CAMBODIA</span>
           </div>
         </div>
 
@@ -99,7 +99,7 @@ export const Hero: React.FC = () => {
               transition={{ delay: 0.65, duration: 0.7 }}
               className="text-base sm:text-xl text-[#fff3e6]/85 max-w-xl font-normal leading-relaxed"
             >
-              Junior Software Developer at <strong className="text-white font-semibold">TSD Co., Ltd.</strong> and Computer Science graduate from <strong className="text-white font-semibold">RUPP</strong>. Building enterprise SaaS platforms, offline-first POS systems, free theme website templates (HTML/CSS/JS), and native Bakong KHQR FinTech integrations.
+              Full-Stack Developer & Software Engineer at <strong className="text-white font-semibold">Technology Solution Development TSD Co., Ltd.</strong>, Founder of <strong className="text-white font-semibold">Builware.app</strong>, and <strong className="text-white font-semibold">Royal University of Phnom Penh (RUPP)</strong> alumnus. Building web applications, digital products, enterprise SaaS platforms, POS systems, and native Bakong KHQR FinTech integrations.
             </motion.p>
 
             {/* Magnetic Action Buttons */}

@@ -29,7 +29,7 @@ export const Experience: React.FC = () => {
 
         {/* Large Experience Cards that turn red and lift on hover */}
         <div className="grid lg:grid-cols-2 gap-8">
-          {EXPERIENCES.slice(0, 2).map((item, idx) => (
+          {EXPERIENCES.slice(0, -1).map((item, idx) => (
             <Reveal key={item.id} delay={idx * 0.12}>
               <div className="h-full rounded-[30px] border border-[#141010]/10 bg-white p-8 sm:p-12 transition-all duration-300 hover:bg-[#d4261c] hover:text-white group shadow-sm hover:shadow-2xl hover:-translate-y-2 flex flex-col justify-between cursor-default">
                 <div className="space-y-6">
@@ -92,28 +92,31 @@ export const Experience: React.FC = () => {
         </div>
 
         {/* Education & Academic Card */}
-        {EXPERIENCES[2] && (
+        {(() => {
+          const edu = EXPERIENCES[EXPERIENCES.length - 1];
+          if (!edu) return null;
+          return (
           <Reveal delay={0.2}>
             <div className="rounded-[30px] border border-[#141010]/10 bg-white p-8 sm:p-10 transition-all duration-300 hover:bg-[#d4261c] hover:text-white group shadow-sm hover:shadow-2xl hover:-translate-y-2 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 cursor-default">
               <div className="space-y-2">
                 <div className="flex items-center gap-3">
                   <span className="text-xs font-black tracking-wider uppercase text-[#d4261c] group-hover:text-white transition-colors">
-                    {EXPERIENCES[2].period}
+                    {edu.period}
                   </span>
                   <span className="text-[11px] font-black uppercase tracking-widest px-3 py-0.5 rounded-full bg-[#141010]/5 group-hover:bg-white/20 transition-colors">
-                    {EXPERIENCES[2].type}
+                    {edu.type}
                   </span>
                 </div>
                 <h3 className="font-display font-black text-2xl sm:text-3xl uppercase tracking-[-0.04em]">
-                  {EXPERIENCES[2].role} — {EXPERIENCES[2].company}
+                  {edu.role} — {edu.company}
                 </h3>
                 <p className="text-sm opacity-80 max-w-2xl leading-relaxed">
-                  {EXPERIENCES[2].summary}
+                  {edu.summary}
                 </p>
               </div>
 
               <div className="flex flex-wrap gap-2 md:justify-end shrink-0">
-                {EXPERIENCES[2].skills.slice(0, 4).map((s) => (
+                {edu.skills.slice(0, 4).map((s) => (
                   <span
                     key={s}
                     className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#141010]/5 group-hover:bg-white/20 group-hover:text-white text-[#141010] transition-colors"
@@ -124,7 +127,8 @@ export const Experience: React.FC = () => {
               </div>
             </div>
           </Reveal>
-        )}
+          );
+        })()}
       </div>
     </section>
   );

@@ -87,8 +87,8 @@ export const Services: React.FC = () => {
           </Reveal>
           <Reveal delay={0.1}>
             <p className="text-sm sm:text-base text-[#141010]/70 max-w-md font-normal leading-relaxed">
-              Specialized engineering services tailored for high-stakes consumer platforms,
-              enterprise applications, and native digital commerce.
+              Practical, modern engineering services focused on building fast web apps,
+              digital products, payment integrations, and clean interfaces that people love to use.
             </p>
           </Reveal>
         </div>

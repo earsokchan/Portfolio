@@ -11,7 +11,7 @@ const STATS = [
   {
     number: '02+',
     label: 'YEARS IN PRODUCTION',
-    detail: 'Full-time software engineering at TSD Co., Ltd.',
+    detail: 'Technology Solution Development TSD Co., Ltd.',
   },
   {
     number: '100%',
@@ -41,17 +41,17 @@ export const About: React.FC = () => {
         <Reveal delay={0.1}>
           <div className="max-w-6xl">
             <h2 className="font-display font-black text-3xl sm:text-5xl md:text-6xl lg:text-7xl uppercase leading-[0.98] tracking-[-0.045em] text-[#141010]">
-              I BUILD DIGITAL PLATFORMS WHERE{' '}
+              I BUILD{' '}
               <span className="text-[#d4261c] underline decoration-4 underline-offset-8">
-                METICULOUS TYPOGRAPHY
+                WEB APPLICATIONS
               </span>{' '}
-              MEETS{' '}
-              <span className="text-[#d4261c]">HIGH-VELOCITY CODE</span>. FROM
-              COMPLEX SAAS SYSTEMS TO MISSION-CRITICAL{' '}
+              AND{' '}
+              <span className="text-[#d4261c]">DIGITAL PRODUCTS</span> THAT ARE
+              FAST, RELIABLE, AND EASY TO USE. FROM{' '}
               <span className="bg-[#141010] text-[#fff3e6] px-3 py-1 rounded-xl inline-block my-1">
-                FINTECH PROTOCOLS
-              </span>
-              , I ENGINEER PRODUCTS THAT USERS TRUST AND BUSINESSES SCALE UPON.
+                BUILWARE.APP
+              </span>{' '}
+              TO BUSINESS SYSTEMS, I TURN IDEAS INTO REAL SOFTWARE THAT PEOPLE USE.
             </h2>
           </div>
         </Reveal>
@@ -69,15 +69,16 @@ export const About: React.FC = () => {
 
           <div className="lg:col-span-7 space-y-6 text-base sm:text-lg text-[#141010]/80 leading-relaxed font-normal">
             <p>
-              Based in Phnom Penh, Cambodia, I specialize in bridging intricate technical
-              requirements with refined editorial user interfaces. Currently serving as Junior
-              Software Developer at <strong>TSD Co., Ltd.</strong>, I work daily on high-stakes
-              e-commerce engines, POS terminal drivers, and real-time payment webhooks.
+              Hi, I&apos;m <strong>Ear Sokchan</strong> — a Full-Stack Developer and Software Engineer
+              based in Voat Phnum, Phnom Penh, Cambodia. Currently building at{' '}
+              <strong>Technology Solution Development TSD Co., Ltd.</strong> and creating products as
+              the Founder of <strong>Builware.app</strong>, I love turning real-world ideas into
+              clean, fast web applications and digital tools people actually enjoy using.
             </p>
             <p>
-              My approach eliminates bloat. Every line of TypeScript is purposeful, every
-              Framer Motion transition is physically grounded, and every database transaction
-              is validated for zero-drop reliability.
+              From responsive interfaces and smooth interactions to reliable backends and payment
+              integrations, I focus on keeping things simple, practical, and built to last—no
+              unnecessary clutter, just software that works.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-2">

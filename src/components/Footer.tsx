@@ -69,7 +69,7 @@ export const Footer: React.FC = () => {
               COORDINATES
             </div>
             <div className="text-xs font-bold space-y-1 text-[#fff3e6]/80">
-              <div>Phnom Penh, Cambodia</div>
+              <div>Voat Phnum, Phnom Penh, Cambodia</div>
               <div>Time Zone: UTC+07:00 (Indochina)</div>
               <div>Language: English, Khmer</div>
             </div>

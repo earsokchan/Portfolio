@@ -52,7 +52,7 @@ export const CTA: React.FC = () => {
           {/* Subtitle */}
           <Reveal delay={0.2}>
             <p className="text-base sm:text-xl text-[#141010]/75 max-w-2xl mx-auto font-normal leading-relaxed">
-              Have an ambitious SaaS product, FinTech integration, or high-performance web platform to build? Let's turn your vision into immaculate code.
+              Need a web application, POS system, e-commerce site, or KHQR payment integration? Let&apos;s build something real and useful together.
             </p>
           </Reveal>
 

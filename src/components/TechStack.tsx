@@ -25,33 +25,29 @@ interface TechChip {
 }
 
 const TECH_ITEMS: TechChip[] = [
-  // Frontend
-  { name: 'REACT 18', category: 'CORE FRONTEND', level: 'ADVANCED', icon: Code2 },
-  { name: 'TYPESCRIPT', category: 'LANGUAGE', level: 'STRICT', icon: Terminal },
-  { name: 'NEXT.JS APP ROUTER', category: 'FRAMEWORK', level: 'PRODUCTION', icon: Globe },
-  { name: 'TAILWIND CSS', category: 'STYLING ENGINE', level: 'EXPERT', icon: Zap },
-  { name: 'FRAMER MOTION', category: 'ANIMATION', level: 'PHYSICS', icon: Sparkles },
-  { name: 'LENIS SCROLL', category: 'SMOOTH ENGINE', level: 'INTEGRATED', icon: Workflow },
-
-  // Web Standards & Free Theme Templates
-  { name: 'HTML5 & SEMANTIC UI', category: 'WEB STANDARDS', level: 'W3C COMPLIANT', icon: Globe },
-  { name: 'CSS3 & ANIMATIONS', category: 'STYLING & FX', level: 'FLEX / KEYFRAMES', icon: Sparkles },
-  { name: 'VANILLA JAVASCRIPT', category: 'CORE SCRIPTING', level: 'ES6+ / ZERO BLOAT', icon: Code2 },
-  { name: 'FREE THEME TEMPLATES', category: 'OPEN-SOURCE STARTERS', level: '100% FREE', icon: Layout },
-
-  // Payments & Hardware
-  { name: 'BAKONG KHQR', category: 'FINTECH RAIL', level: 'NATIVE API', icon: CreditCard },
-  { name: 'ABA PAYWAY', category: 'PAYMENT GATEWAY', level: 'PRODUCTION', icon: CreditCard },
-  { name: 'WEBUSB / ESC-POS', category: 'HARDWARE PROTOCOL', level: 'HARDWARE', icon: Cpu },
-  { name: 'WEBSOCKETS & WEBRTC', category: 'REALTIME', level: 'LOW-LATENCY', icon: Smartphone },
+  // Frontend & Web Development
+  { name: 'REACT.JS', category: 'FRONTEND', level: 'PRODUCTION', icon: Code2 },
+  { name: 'NEXT.JS', category: 'FRAMEWORK', level: 'PRODUCTION', icon: Globe },
+  { name: 'TAILWIND CSS', category: 'STYLING', level: 'UI DESIGN', icon: Zap },
+  { name: 'HTML5 / CSS3 / JS', category: 'WEB DEVELOPMENT', level: 'CORE SKILLS', icon: Layout },
 
   // Backend & Databases
-  { name: 'NODE.JS', category: 'RUNTIME', level: 'SCALE', icon: Server },
-  { name: 'EXPRESS / FASTIFY', category: 'REST APIS', level: 'HIGH-THROUGHPUT', icon: Layers },
-  { name: 'MONGODB', category: 'NOSQL DATABASE', level: 'SCHEMA DESIGN', icon: Database },
-  { name: 'POSTGRESQL', category: 'RELATIONAL DB', level: 'ACID / RBAC', icon: Database },
-  { name: 'PRISMA ORM', category: 'DATA MAPPING', level: 'TYPE-SAFE', icon: Workflow },
-  { name: 'DOCKER & VERCEL', category: 'DEPLOYMENT', level: 'CI/CD', icon: Globe },
+  { name: 'PHP', category: 'BACKEND LANGUAGE', level: 'PRODUCTION', icon: Terminal },
+  { name: 'LARAVEL', category: 'BACKEND FRAMEWORK', level: 'TSD CO., LTD.', icon: Layers },
+  { name: 'MYSQL', category: 'RELATIONAL DB', level: 'PRODUCTION', icon: Database },
+  { name: 'MONGODB', category: 'NOSQL DATABASE', level: 'PRODUCTION', icon: Database },
+
+  // APIs, Systems & Commerce
+  { name: 'REST APIS', category: 'API DEVELOPMENT', level: 'INTEGRATION', icon: Server },
+  { name: 'POS SYSTEMS', category: 'POINT OF SALE', level: 'TSD CO., LTD.', icon: Cpu },
+  { name: 'E-COMMERCE', category: 'DIGITAL COMMERCE', level: 'TSD CO., LTD.', icon: Globe },
+  { name: 'WEB APPLICATIONS', category: 'FULL-STACK', level: 'END-TO-END', icon: Workflow },
+
+  // Payments & Integrations
+  { name: 'BAKONG KHQR', category: 'PAYMENT RAIL', level: 'INTEGRATED', icon: CreditCard },
+  { name: 'PAYMENT GATEWAYS', category: 'FINTECH', level: 'PRODUCTION', icon: CreditCard },
+  { name: 'RESPONSIVE UI', category: 'CROSS-DEVICE', level: 'MOBILE-FIRST', icon: Smartphone },
+  { name: 'GIT & DEPLOYMENT', category: 'WORKFLOW', level: 'CI/CD', icon: Sparkles },
 ];
 
 export const TechStack: React.FC = () => {
@@ -83,7 +79,7 @@ export const TechStack: React.FC = () => {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="text-sm sm:text-base text-[#fff3e6]/70 max-w-md font-normal leading-relaxed">
-                Battle-tested tools, core web standards (HTML5/CSS3/JS), and modern frameworks deployed in production across SaaS platforms, FinTech, and free theme templates.
+                Real-world technologies and skills I use daily to build web applications, APIs, POS systems, e-commerce platforms, and payment integrations.
               </p>
             </Reveal>
           </div>
