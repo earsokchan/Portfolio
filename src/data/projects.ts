@@ -39,9 +39,9 @@ export const PROJECTS: Project[] = [
     title: 'Builware Platform',
     category: 'E-Commerce SaaS Ecosystem',
     year: '2024 - 2025',
-    tagline: 'Multi-store e-commerce & automated inventory platform with FinTech integration.',
+    tagline: 'Multi-store e-commerce and inventory platform built for local businesses.',
     description:
-      'A multi-store e-commerce & inventory SaaS ecosystem empowering businesses with real-time analytics, automated order fulfillment, and native Cambodian payment rails (ABA PayWay / Bakong KHQR).',
+      'My own platform helping shops manage products, orders, and sales in one place—with built-in ABA PayWay and Bakong KHQR payment support.',
     highlights: [
       'Multi-tenant storefronts & unified merchant admin console',
       'ABA PayWay & Bakong KHQR dynamic QR payment settlement',
@@ -60,9 +60,9 @@ export const PROJECTS: Project[] = [
     title: 'GPS Speed Cam (Orbit 360)',
     category: 'GPS Video Camera App',
     year: '2024',
-    tagline: 'High-precision telemetry video recording with Three.js 360° panoramic view.',
+    tagline: 'Camera web app that overlays live GPS speed directly on video.',
     description:
-      'A camera app that records video with live GPS ground speed on screen. Track current, max and average speed plus trip distance, in VIDEO, DUAL CAM, 360 and 4K modes.',
+      'A web camera app that records video with real-time GPS speed on screen. Track current, max, and average speed plus trip distance across Video, Dual Cam, 360°, and 4K modes.',
     highlights: [
       'Live GPS speed readout with ±5m lock accuracy',
       'Trip stats: current, max, avg speed & distance',
@@ -82,9 +82,9 @@ export const PROJECTS: Project[] = [
     title: 'GSS Cambodia',
     category: 'Corporate Enterprise Portal',
     year: '2023 - 2024',
-    tagline: 'Pixel-perfect corporate showcase with serverless architecture and motion design.',
+    tagline: 'Modern, responsive website showcasing GSS Cambodia security services.',
     description:
-      'Pixel-perfect clone of the official GSS Cambodia corporate site with security service showcases, responsive layouts, interactive hero banners, and serverless architecture.',
+      'A clean, responsive website built for GSS Cambodia featuring their security services, interactive hero banners, and a fast browsing experience on mobile and desktop.',
     highlights: [
       'Next.js serverless SSR architecture with sub-second loading',
       'Pixel-perfect responsive layout & custom physics motion',
@@ -103,9 +103,9 @@ export const PROJECTS: Project[] = [
     title: 'Builware POS',
     category: 'Point of Sale System',
     year: '2024',
-    tagline: 'Cloud POS and store management suite for high-volume retail transactions.',
+    tagline: 'Easy-to-use POS and store management system for daily sales.',
     description:
-      'Cloud POS and store management suite for high-volume retail transactions, instant barcode scanning, thermal receipt printing, cash drawer triggering, and revenue analytics.',
+      'A web-based point-of-sale system made for fast checkout, barcode scanning, receipt printing, inventory tracking, and clear daily sales reports.',
     highlights: [
       'Instant split-second barcode billing & ESC/POS receipts',
       'Live multi-warehouse inventory & low-stock alerts',
@@ -124,9 +124,9 @@ export const PROJECTS: Project[] = [
     title: 'Hun Sen Kampong Tralach High School',
     category: 'School Management System',
     year: '2024',
-    tagline: 'Digital school portal facilitating student enrollment, grades, and bilingual news.',
+    tagline: 'School portal for student records, grades, and Khmer/English news.',
     description:
-      'Digital school portal facilitating student enrollment, grade recording, teacher management, transcript generation, and bilingual news distribution in Khmer and English.',
+      'A dynamic school website and management system for handling student enrollment, grades, teachers, transcripts, and school news in both Khmer and English.',
     highlights: [
       'Comprehensive academic records & grading suite',
       'Bilingual Khmer / English (i18n) localization',
@@ -145,9 +145,9 @@ export const PROJECTS: Project[] = [
     title: 'Target Store Online Shop',
     category: 'E-Commerce & Fashion',
     year: '2023',
-    tagline: 'Modern clothing store with interactive catalogs and Bakong KHQR checkout.',
+    tagline: 'Online clothing store with variants, cart, and Bakong KHQR checkout.',
     description:
-      'Modern clothing store featuring interactive catalogs, dynamic size/color variants, persistent shopping cart state management, and seamless Bakong KHQR payment processing.',
+      'A modern online fashion store with product filtering, size and color options, a smooth shopping cart, and quick Bakong KHQR checkout for customers.',
     highlights: [
       'Dynamic multi-attribute filters & real-time variant selectors',
       'Seamless Bakong KHQR checkout with instant confirmation',
@@ -166,9 +166,9 @@ export const PROJECTS: Project[] = [
     title: 'Bantobchuol System',
     category: 'Room Rental Management',
     year: '2023',
-    tagline: 'Property management platform tracking rental contracts and utility billing.',
+    tagline: 'Rental room management system for contracts, utilities, and invoices.',
     description:
-      'Property management platform tracking residential rental contracts, automatic water/electric utility calculation from meter readings, and automated tenant invoice generation.',
+      'A practical web app for landlords to manage rooms, tenant contracts, automatic water and electricity billing from meter readings, and monthly invoices.',
     highlights: [
       'Automatic utility & electricity/water meter formula calculation',
       'Monthly digital invoice & receipt PDF generator',
@@ -187,9 +187,9 @@ export const PROJECTS: Project[] = [
     title: 'KottraKangea',
     category: 'Developer Productivity SaaS',
     year: '2024',
-    tagline: 'Task tracking tool streamlining sprint planning, assignments, and timelines.',
+    tagline: 'Simple task and sprint tracker for organizing projects and teams.',
     description:
-      'Task tracking and productivity tool streamlining agile sprint planning, developer task assignments, code review workflows, and timeline roadmaps.',
+      'A clean task management web app that helps teams organize work, assign tasks, track progress on boards, and stay on top of project deadlines.',
     highlights: [
       'Kanban boards & sprint task management with drag-and-drop',
       'Real-time team activity metrics & velocity charts',
@@ -208,9 +208,9 @@ export const PROJECTS: Project[] = [
     title: 'DL-System Ice Warehouse',
     category: 'Warehouse & Supply Chain',
     year: '2023',
-    tagline: 'Ice plant supply chain system managing distribution routes and stock movement.',
+    tagline: 'Warehouse system for tracking ice production, deliveries, and stock.',
     description:
-      'Ice plant supply chain and warehouse system managing distribution logistics, delivery routes, customer credit tracking, daily production batches, and stock movement logs.',
+      'A Laravel and MySQL management system for an ice warehouse—tracking daily production, delivery routes, customer credit balances, and inventory stock.',
     highlights: [
       'Daily production batch logging & route delivery sheets',
       'Customer credit ledger & balance settlement tracker',
@@ -228,9 +228,9 @@ export const PROJECTS: Project[] = [
     title: 'The Little Cafe',
     category: 'Digital Cafe Menu & POS',
     year: '2023',
-    tagline: 'Mobile-first digital menu for food & beverage ordering with QR table scanning.',
+    tagline: 'Mobile-friendly digital cafe menu with QR table ordering.',
     description:
-      'Mobile-first digital menu for food & beverage ordering with instant category filtering, dietary preference tags, and QR table scanning for fast customer checkout.',
+      'A clean, mobile-first digital menu where customers can scan a table QR code, browse drinks and food quickly by category, and place orders easily.',
     highlights: [
       'Touch-optimized digital menu experience with sub-second search',
       'Instant category filter & responsive item customization',
@@ -249,9 +249,9 @@ export const PROJECTS: Project[] = [
     title: 'Developer Portfolio',
     category: 'Free Open Source Portfolio',
     year: '2026',
-    tagline: 'Modern open-source developer portfolio built with React 18, Vite, and Motion.',
+    tagline: 'My open-source developer portfolio built with React, Vite, and Motion.',
     description:
-      'The complete open-source codebase for this personal developer portfolio. Features bold editorial aesthetics, Lenis smooth scrolling, spring cursor physics, and modular TypeScript architectures.',
+      'The open-source code behind this portfolio site. Built with React, TypeScript, Tailwind CSS, and Framer Motion to showcase my real projects, skills, and experience.',
     highlights: [
       'Bold editorial aesthetic with cream, red, and ink color blocks',
       'Lenis smooth scroll + Framer Motion velocity-tilt cursor previews',
