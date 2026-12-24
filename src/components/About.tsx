@@ -106,7 +106,7 @@ export const About: React.FC = () => {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-4">
           {STATS.map((stat, idx) => (
             <Reveal key={stat.label} delay={idx * 0.1}>
-              <div className="bg-white rounded-[30px] p-8 border border-[#141010]/10 shadow-sm hover:shadow-xl hover:border-[#d4261c] transition-all duration-300 group">
+              <div className="bg-white rounded-[30px] p-8 border border-[#141010]/10 shadow-sm hover:border-[#d4261c]/50 transition-colors duration-300 group">
                 <div className="font-display font-black text-5xl sm:text-6xl uppercase tracking-[-0.045em] text-[#d4261c] group-hover:scale-105 transition-transform origin-left">
                   {stat.number}
                 </div>

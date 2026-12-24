@@ -25,11 +25,11 @@ export const CTA: React.FC = () => {
 
   return (
     <section id="contact" className="px-3 sm:px-6 md:px-8 py-8 sm:py-12 bg-[#fff3e6] w-full max-w-full overflow-hidden">
-      <div className="bg-white rounded-[32px] sm:rounded-[56px] border border-[#141010]/10 py-16 sm:py-24 lg:py-32 px-4 sm:px-8 md:px-12 lg:px-16 overflow-hidden relative shadow-xl w-full min-w-0">
+      <div className="bg-white rounded-[32px] sm:rounded-[56px] border border-[#141010]/10 py-16 sm:py-24 lg:py-32 px-4 sm:px-8 md:px-12 lg:px-16 overflow-hidden relative shadow-lg w-full min-w-0">
         {/* Ambient Corner Accent */}
         <div
           aria-hidden="true"
-          className="absolute -top-20 -left-20 w-80 h-80 rounded-full bg-[#d4261c]/10 blur-3xl pointer-events-none"
+          className="absolute -top-20 -left-20 w-80 h-80 rounded-full bg-[#d4261c]/15 blur-2xl pointer-events-none"
         />
 
         <div className="max-w-6xl mx-auto space-y-12 text-center relative z-10">

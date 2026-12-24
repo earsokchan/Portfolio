@@ -20,7 +20,7 @@ export const Hero: React.FC = () => {
   });
 
   // Parallax transform for the background giant outlined text
-  const parallaxX = useTransform(scrollYProgress, [0, 1], ['0%', '-25%']);
+  const parallaxX = useTransform(scrollYProgress, [0, 1], ['0%', '-12%']);
 
   const lineVariants: Variants = {
     hidden: { y: '115%', opacity: 0 },
@@ -49,13 +49,13 @@ export const Hero: React.FC = () => {
       {/* Giant Outlined Background Word with Scroll Parallax */}
       <div
         aria-hidden="true"
-        className="absolute top-1/2 -translate-y-1/2 left-0 w-full pointer-events-none select-none overflow-hidden opacity-25"
+        className="absolute top-1/2 -translate-y-1/2 left-0 w-full pointer-events-none select-none overflow-hidden opacity-12"
       >
         <motion.div
           style={{ x: shouldReduceMotion ? 0 : parallaxX }}
-          className="whitespace-nowrap font-display font-black text-[22vw] leading-none uppercase stroke-text tracking-[-0.04em]"
+          className="whitespace-nowrap font-display font-black text-[20vw] leading-none uppercase stroke-text tracking-[-0.04em]"
         >
-          DEVELOPER · ARCHITECT · THEME CREATOR · ENGINEER · DEVELOPER ·
+          DEVELOPER · ARCHITECT · ENGINEER ·
         </motion.div>
       </div>
 
@@ -156,11 +156,10 @@ export const Hero: React.FC = () => {
                 initial={{ opacity: 0, scale: 0.92, y: 30 }}
                 animate={{ opacity: 1, scale: 1, y: 0 }}
                 transition={{ duration: 0.9, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
-                className="relative w-full h-[460px] sm:h-[540px] rounded-t-[160px] rounded-b-[30px] border-4 border-[#fff3e6]/30 bg-[#141010] overflow-hidden shadow-2xl flex items-end justify-center group"
+                className="relative w-full h-[460px] sm:h-[540px] rounded-t-[160px] rounded-b-[30px] border border-[#141010]/20 bg-[#141010] overflow-hidden shadow-lg flex items-end justify-center group"
               >
-                {/* Arch Background Radial Glow */}
-                <div className="absolute inset-0 bg-gradient-to-b from-[#141010] via-[#221c1c] to-[#141010]" />
-                <div className="absolute top-12 w-64 h-64 rounded-full bg-[#d4261c]/30 blur-2xl pointer-events-none" />
+                {/* Arch Background */}
+                <div className="absolute inset-0 bg-[#141010]" />
 
                 {/* Profile Photo */}
                 <img
@@ -189,7 +188,7 @@ export const Hero: React.FC = () => {
                 initial={{ opacity: 0, x: -20, y: 10 }}
                 animate={{ opacity: 1, x: 0, y: 0 }}
                 transition={{ delay: 0.8, duration: 0.6 }}
-                className="absolute -top-4 -left-4 z-30 bg-white text-[#141010] rounded-full px-4 py-2 shadow-xl border border-[#141010]/10 flex items-center gap-2"
+                className="absolute -top-4 -left-4 z-30 bg-white text-[#141010] rounded-full px-4 py-2 border border-[#141010]/15 flex items-center gap-2"
               >
                 <Sparkles className="w-3.5 h-3.5 text-[#d4261c]" />
                 <span className="text-xs font-extrabold uppercase tracking-wider">
@@ -202,43 +201,13 @@ export const Hero: React.FC = () => {
                 initial={{ opacity: 0, x: 20, y: -10 }}
                 animate={{ opacity: 1, x: 0, y: 0 }}
                 transition={{ delay: 1, duration: 0.6 }}
-                className="absolute bottom-16 -right-4 sm:-right-8 z-30 bg-[#141010] text-[#fff3e6] rounded-full px-4 py-2 shadow-2xl border border-[#fff3e6]/20 flex items-center gap-2"
+                className="absolute bottom-16 -right-4 sm:-right-8 z-30 bg-[#141010] text-[#fff3e6] rounded-full px-4 py-2 border border-[#fff3e6]/20 flex items-center gap-2"
               >
-                <span className="w-2 h-2 rounded-full bg-[#d4261c] animate-ping" />
                 <span className="text-xs font-extrabold uppercase tracking-wider">
                   BAKONG KHQR & PAYWAY
                 </span>
               </motion.div>
 
-              {/* Rotating Circular Text Badge (SVG textPath) */}
-              <div className="absolute -top-8 -right-8 z-30 pointer-events-none">
-                <motion.div
-                  animate={{ rotate: 360 }}
-                  transition={{ duration: 16, repeat: Infinity, ease: 'linear' }}
-                  className="w-28 h-28 sm:w-32 sm:h-32 flex items-center justify-center rounded-full bg-[#141010] text-[#fff3e6] border-2 border-[#fff3e6]/30 shadow-2xl"
-                >
-                  <svg
-                    viewBox="0 0 100 100"
-                    className="w-full h-full p-1.5"
-                    aria-hidden="true"
-                  >
-                    <path
-                      id="circleTextPath"
-                      d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"
-                      fill="none"
-                    />
-                    <text
-                      className="text-[9.5px] font-extrabold uppercase tracking-[0.22em] fill-[#fff3e6]"
-                    >
-                      <textPath href="#circleTextPath" startOffset="0%">
-                        ✦ EAR SOKCHAN ✦ FULL STACK ✦ 2026 ✦
-                      </textPath>
-                    </text>
-                  </svg>
-                  {/* Central Starlet / Dot */}
-                  <div className="absolute w-3 h-3 rounded-full bg-[#d4261c]" />
-                </motion.div>
-              </div>
             </div>
           </div>
         </div>

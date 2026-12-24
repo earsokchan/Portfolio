@@ -10,7 +10,7 @@ export const Footer: React.FC = () => {
     <footer className="bg-[#141010] text-[#fff3e6] rounded-t-[36px] sm:rounded-t-[56px] pt-16 sm:pt-24 lg:pt-28 pb-10 sm:pb-12 px-4 sm:px-8 md:px-12 lg:px-16 overflow-hidden relative select-none w-full max-w-full">
       <div className="max-w-7xl mx-auto space-y-12 sm:space-y-20 w-full min-w-0">
         {/* Top Info Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 border-b border-white/15 pb-16">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 border-b border-white/10 pb-16">
           {/* Column 1: Slogan & Status */}
           <div className="col-span-2 md:col-span-1 space-y-4">
             <div className="flex items-center gap-2">
@@ -99,7 +99,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Colophon Bar */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-white/10 text-xs font-bold uppercase tracking-wider text-[#fff3e6]/60">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-white/6 text-xs font-bold uppercase tracking-wider text-[#fff3e6]/50">
           <div>
             © 2026 EAR SOKCHAN · ALL RIGHTS RESERVED
           </div>

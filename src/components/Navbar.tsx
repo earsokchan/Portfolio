@@ -40,7 +40,7 @@ export const Navbar: React.FC = () => {
       >
         <nav
           aria-label="Main Navigation"
-          className="pointer-events-auto w-full max-w-4xl bg-white/95 backdrop-blur-md rounded-full shadow-lg border border-[#141010]/10 px-5 sm:px-7 py-2.5 sm:py-3 flex items-center justify-between"
+          className="pointer-events-auto w-full max-w-4xl bg-white/90 backdrop-blur-sm rounded-full shadow-md border border-[#141010]/10 px-5 sm:px-7 py-2.5 sm:py-3 flex items-center justify-between"
         >
           {/* Brand Logo */}
           <a
@@ -101,7 +101,7 @@ export const Navbar: React.FC = () => {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: -10 }}
             transition={{ duration: 0.25, ease: 'easeOut' }}
-            className="fixed top-20 left-4 right-4 z-40 bg-white rounded-[30px] border border-[#141010]/10 shadow-2xl p-6 md:hidden"
+            className="fixed top-20 left-4 right-4 z-40 bg-white rounded-[30px] border border-[#141010]/10 shadow-lg p-6 md:hidden"
           >
             <div className="flex flex-col gap-4 text-center">
               {NAV_ITEMS.map((item) => (

@@ -164,7 +164,7 @@ export const ProjectList: React.FC = () => {
                 onMouseEnter={() => !mouse.isTouch && setActiveProject(project)}
                 onMouseLeave={() => !mouse.isTouch && setActiveProject(null)}
                 className={`group relative transition-colors duration-300 w-full min-w-0 ${
-                  isHovered ? 'bg-[#d4261c] text-white' : 'bg-transparent text-[#141010]'
+                  isHovered ? 'bg-[#d4261c]/10' : 'bg-transparent'
                 }`}
               >
                 <div className="py-6 sm:py-10 lg:py-12 px-3 sm:px-8 flex flex-col gap-5 sm:gap-6 w-full min-w-0">
@@ -185,7 +185,7 @@ export const ProjectList: React.FC = () => {
                             <span
                               className={`text-[10px] font-black uppercase tracking-widest px-2.5 py-0.5 rounded ${
                                 isHovered
-                                  ? 'bg-white text-[#d4261c]'
+                                  ? 'bg-[#141010] text-[#fff3e6]'
                                   : 'bg-[#141010] text-[#fff3e6]'
                               } transition-colors`}
                             >
@@ -196,7 +196,7 @@ export const ProjectList: React.FC = () => {
                             {project.category} · {project.year}
                           </span>
                         </div>
-                        <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase leading-[0.98] tracking-[-0.045em] transition-transform duration-300 group-hover:translate-x-2">
+                        <h3 className="font-display font-black text-3xl sm:text-4xl md:text-5xl uppercase leading-[0.98] tracking-[-0.045em]">
                           {project.title}
                         </h3>
                         {project.metrics && (
@@ -214,7 +214,7 @@ export const ProjectList: React.FC = () => {
                           key={tag}
                           className={`text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full border transition-colors ${
                             isHovered
-                              ? 'border-white/30 bg-white/10 text-white'
+                              ? 'border-[#d4261c]/50 bg-[#d4261c]/10 text-[#d4261c]'
                               : 'border-[#141010]/15 bg-white text-[#141010]/80'
                           }`}
                         >
@@ -229,7 +229,7 @@ export const ProjectList: React.FC = () => {
                         aria-label={`Inspect poster for ${project.title}`}
                         className={`px-3 py-1.5 rounded-full text-xs font-black uppercase tracking-wider border transition-all ${
                           isHovered
-                            ? 'border-white bg-white text-[#d4261c] hover:bg-[#141010] hover:text-white hover:border-[#141010]'
+                            ? 'border-[#d4261c]/40 bg-[#d4261c]/10 text-[#d4261c]'
                             : 'border-[#141010]/20 bg-white text-[#141010] hover:border-[#d4261c] hover:text-[#d4261c]'
                         }`}
                       >
@@ -246,7 +246,7 @@ export const ProjectList: React.FC = () => {
                             aria-label={`View ${project.title} source code on GitHub`}
                             className={`p-2.5 rounded-full border transition-all ${
                               isHovered
-                                ? 'border-white bg-white text-[#d4261c] hover:scale-110'
+                                ? 'border-[#d4261c]/40 bg-[#d4261c]/10 text-[#d4261c] hover:scale-105'
                                 : 'border-[#141010]/20 bg-white text-[#141010] hover:border-[#d4261c] hover:text-[#d4261c]'
                             }`}
                           >
@@ -262,7 +262,7 @@ export const ProjectList: React.FC = () => {
                             aria-label={`Visit live demo for ${project.title}`}
                             className={`p-2.5 rounded-full border transition-all ${
                               isHovered
-                                ? 'border-white bg-white text-[#d4261c] hover:scale-110'
+                                ? 'border-[#d4261c]/40 bg-[#d4261c]/10 text-[#d4261c] hover:scale-105'
                                 : 'border-[#141010]/20 bg-white text-[#141010] hover:border-[#d4261c] hover:text-[#d4261c]'
                             }`}
                           >
@@ -276,9 +276,7 @@ export const ProjectList: React.FC = () => {
                   {/* Summary & Key Highlights */}
                   <div className="pl-0 sm:pl-16 space-y-3">
                     <p
-                      className={`text-sm sm:text-base max-w-4xl leading-relaxed transition-colors ${
-                        isHovered ? 'text-white/95' : 'text-[#141010]/80'
-                      }`}
+                      className="text-sm sm:text-base max-w-4xl leading-relaxed text-[#141010]/90"
                     >
                       {project.description}
                     </p>
@@ -288,9 +286,7 @@ export const ProjectList: React.FC = () => {
                       {project.highlights.map((h, i) => (
                         <div key={i} className="flex items-center gap-2">
                           <CheckCircle2
-                            className={`w-3.5 h-3.5 shrink-0 ${
-                              isHovered ? 'text-white' : 'text-[#d4261c]'
-                            } transition-colors`}
+                            className="w-3.5 h-3.5 shrink-0 text-[#d4261c]"
                           />
                           <span className="opacity-90">{h}</span>
                         </div>
@@ -329,7 +325,7 @@ export const ProjectList: React.FC = () => {
                 y: previewY,
                 rotate: tiltAngle,
               }}
-              className="fixed top-0 left-0 pointer-events-none z-50 w-88 h-56 rounded-[26px] overflow-hidden shadow-2xl border-2 border-white bg-[#141010] hidden lg:block"
+              className="fixed top-0 left-0 pointer-events-none z-50 w-80 h-52 rounded-[22px] overflow-hidden shadow-lg border border-[#141010]/20 bg-[#141010] hidden lg:block"
             >
               <img
                 src={activeProject.image}
@@ -367,7 +363,7 @@ export const ProjectList: React.FC = () => {
               exit={{ scale: 0.92, y: 20 }}
               transition={{ type: 'spring', damping: 25, stiffness: 300 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative max-w-4xl w-full bg-white rounded-[32px] overflow-hidden shadow-2xl border border-white/20 max-h-[90vh] flex flex-col"
+              className="relative max-w-4xl w-full bg-white rounded-[32px] overflow-hidden shadow-lg border border-[#141010]/10 max-h-[90vh] flex flex-col"
             >
               {/* Modal Top Bar */}
               <div className="flex items-center justify-between p-6 border-b border-[#141010]/10 bg-[#fff3e6]">

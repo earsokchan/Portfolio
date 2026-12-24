@@ -127,7 +127,7 @@ export const FreeTemplates: React.FC = () => {
                     : 'bg-white text-[#141010]/70 border border-[#141010]/15 hover:border-[#d4261c]'
                 }`}
               >
-                ☕ TUBE COFFEE
+                TUBE COFFEE
               </button>
               <button
                 type="button"
@@ -138,7 +138,7 @@ export const FreeTemplates: React.FC = () => {
                     : 'bg-white text-[#141010]/70 border border-[#141010]/15 hover:border-[#d4261c]'
                 }`}
               >
-                🍗 KFC FAST FOOD
+                KFC FAST FOOD
               </button>
             </div>
           </div>
@@ -146,11 +146,11 @@ export const FreeTemplates: React.FC = () => {
 
         {/* FEATURED PRODUCT HERO CARD */}
         <Reveal delay={0.2} className="w-full min-w-0">
-          <div className="bg-white rounded-[24px] sm:rounded-[36px] border-2 border-[#141010]/15 shadow-xl overflow-hidden group hover:border-[#d4261c] transition-all duration-300 w-full min-w-0">
+          <div className="bg-white rounded-[24px] sm:rounded-[36px] border border-[#141010]/15 shadow-lg overflow-hidden group hover:border-[#d4261c]/50 transition-colors duration-300 w-full min-w-0">
             <div className="grid lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 p-4 sm:p-8 lg:p-12 items-center w-full min-w-0">
               {/* Product Poster Visual (Left Column) */}
               <div className="lg:col-span-7 relative w-full min-w-0">
-                <div className="relative rounded-[18px] sm:rounded-[28px] overflow-hidden border border-[#141010]/10 shadow-lg bg-[#141010] aspect-[16/10] sm:aspect-[4/3] w-full group-hover:shadow-2xl transition-all duration-500">
+                <div className="relative rounded-[18px] sm:rounded-[28px] overflow-hidden border border-[#141010]/10 shadow-lg bg-[#141010] aspect-[16/10] sm:aspect-[4/3] w-full">
                   <img
                     src={spotlightTemplate.poster}
                     alt={`${spotlightTemplate.title} mockup showcase`}
@@ -307,7 +307,7 @@ export const FreeTemplates: React.FC = () => {
             {filteredTemplates.map((template, idx) => {
               return (
                 <Reveal key={template.id} delay={idx * 0.08} className="w-full min-w-0 h-full">
-                  <div className="w-full min-w-0 h-full bg-white rounded-[24px] sm:rounded-[30px] border border-[#141010]/15 overflow-hidden shadow-sm hover:shadow-xl hover:border-[#d4261c] transition-all duration-300 flex flex-col justify-between group">
+                  <div className="w-full min-w-0 h-full bg-white rounded-[24px] sm:rounded-[30px] border border-[#141010]/15 overflow-hidden shadow-sm hover:border-[#d4261c]/50 transition-colors duration-300 flex flex-col justify-between group">
                     {/* Poster Card Top */}
                     <div className="w-full min-w-0">
                       {/* Poster Mockup Image */}
@@ -451,7 +451,7 @@ export const FreeTemplates: React.FC = () => {
               exit={{ scale: 0.92, y: 20 }}
               transition={{ type: 'spring', damping: 25, stiffness: 300 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative max-w-4xl w-full bg-white rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-2xl border border-white/20 max-h-[90vh] flex flex-col"
+              className="relative max-w-4xl w-full bg-white rounded-[24px] sm:rounded-[32px] overflow-hidden shadow-lg border border-[#141010]/10 max-h-[90vh] flex flex-col"
             >
               {/* Modal Top Bar */}
               <div className="flex items-center justify-between p-4 sm:p-6 border-b border-[#141010]/10 bg-[#fff3e6]">

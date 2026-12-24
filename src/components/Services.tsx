@@ -106,9 +106,8 @@ export const Services: React.FC = () => {
               >
                 <Reveal delay={index * 0.08}>
                   <TiltCard
-                    maxTilt={7}
-                    scaleOnHover={1.015}
-                    className={`h-full rounded-[30px] p-8 sm:p-10 shadow-sm transition-shadow duration-300 hover:shadow-2xl ${styles.cardBg}`}
+                    hoverLift={-2}
+                    className={`h-full rounded-[30px] p-8 sm:p-10 shadow-sm hover:border-[#d4261c]/40 transition-colors duration-300 ${styles.cardBg}`}
                   >
                     <div className="flex flex-col justify-between h-full space-y-8">
                       {/* Card Top Row: Number, Tag, and Icon */}

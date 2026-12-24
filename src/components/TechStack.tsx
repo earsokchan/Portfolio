@@ -91,13 +91,8 @@ export const TechStack: React.FC = () => {
               return (
                 <Reveal key={item.name} delay={idx * 0.04}>
                   <motion.div
-                    whileHover={{
-                      y: -8,
-                      scale: 1.04,
-                      transition: { type: 'spring', stiffness: 350, damping: 14 },
-                    }}
                     whileTap={{ scale: 0.98 }}
-                    className="p-5 sm:p-6 rounded-[30px] bg-white/5 border border-white/10 hover:border-[#d4261c] hover:bg-[#d4261c] hover:text-white transition-colors duration-200 group cursor-default shadow-sm hover:shadow-2xl flex flex-col justify-between h-40"
+                    className="p-5 sm:p-6 rounded-[30px] bg-white/5 border border-white/10 hover:border-[#d4261c]/60 transition-colors duration-300 group cursor-default shadow-sm flex flex-col justify-between h-40"
                   >
                     {/* Top Row: Icon and Level */}
                     <div className="flex items-start justify-between">

@@ -31,7 +31,7 @@ export const Experience: React.FC = () => {
         <div className="grid lg:grid-cols-2 gap-8">
           {EXPERIENCES.slice(0, -1).map((item, idx) => (
             <Reveal key={item.id} delay={idx * 0.12}>
-              <div className="h-full rounded-[30px] border border-[#141010]/10 bg-white p-8 sm:p-12 transition-all duration-300 hover:bg-[#d4261c] hover:text-white group shadow-sm hover:shadow-2xl hover:-translate-y-2 flex flex-col justify-between cursor-default">
+              <div className="h-full rounded-[30px] border border-[#141010]/10 bg-white p-8 sm:p-12 transition-colors duration-300 hover:border-[#d4261c]/50 hover:-translate-y-1 group shadow-sm flex flex-col justify-between cursor-default">
                 <div className="space-y-6">
                   {/* Top Meta Bar */}
                   <div className="flex flex-wrap items-center justify-between gap-3 border-b border-current/15 pb-4">
@@ -49,7 +49,7 @@ export const Experience: React.FC = () => {
                     <h3 className="font-display font-black text-3xl sm:text-4xl uppercase leading-[0.98] tracking-[-0.045em] mb-2">
                       {item.role}
                     </h3>
-                    <div className="flex items-center gap-2 text-base font-extrabold text-[#d4261c] group-hover:text-white transition-colors">
+                    <div className="flex items-center gap-2 text-base font-extrabold text-[#d4261c]">
                       <span>{item.company}</span>
                       <span>·</span>
                       <span className="text-xs font-bold text-inherit opacity-85 flex items-center gap-1">
@@ -80,7 +80,7 @@ export const Experience: React.FC = () => {
                   {item.skills.map((skill) => (
                     <span
                       key={skill}
-                      className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#141010]/5 group-hover:bg-white/20 group-hover:text-white text-[#141010] transition-colors"
+                      className="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#141010]/5 text-[#141010]"
                     >
                       {skill}
                     </span>
@@ -97,7 +97,7 @@ export const Experience: React.FC = () => {
           if (!edu) return null;
           return (
           <Reveal delay={0.2}>
-            <div className="rounded-[30px] border border-[#141010]/10 bg-white p-8 sm:p-10 transition-all duration-300 hover:bg-[#d4261c] hover:text-white group shadow-sm hover:shadow-2xl hover:-translate-y-2 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 cursor-default">
+            <div className="rounded-[30px] border border-[#141010]/10 bg-white p-8 sm:p-10 transition-colors duration-300 hover:border-[#d4261c]/50 hover:-translate-y-1 group shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6 cursor-default">
               <div className="space-y-2">
                 <div className="flex items-center gap-3">
                   <span className="text-xs font-black tracking-wider uppercase text-[#d4261c] group-hover:text-white transition-colors">

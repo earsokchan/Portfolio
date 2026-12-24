@@ -13,8 +13,8 @@ interface RevealProps {
 export const Reveal: React.FC<RevealProps> = ({
   children,
   delay = 0,
-  duration = 0.7,
-  yOffset = 32,
+  duration = 0.6,
+  yOffset = 24,
   className = '',
   viewportMargin = '-60px',
 }) => {
